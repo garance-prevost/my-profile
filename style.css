@@ -1,0 +1,109 @@
+body {
+	background-color: #FFFBF1;
+	color: #0B192C;
+	font-family: Baskerville, serif;
+	font-size: 18px ;
+	font-weight: lighter;
+}
+
+h1, h2, h3 {
+	font-family: roboto, sans-serif;
+}
+h1 {
+	color: #FF3E9B;
+	font-size: 32px;
+	font-weight: 900;
+}
+ h2 {
+ 	color: #088395;
+ 	font-size: 20px;
+ 	font-weight: lighter;
+ 	font-weight: 350;
+ }
+
+a {
+	font-family: roboto, sans-serif; 
+	text-decoration: none;
+	color:#66D0BC;
+	transition: color 0.3s ease;
+	font-weight: 600;
+	font-size: 16px;
+}
+
+.container {
+	width: 90%;
+	max-width: 700px;
+	margin: 40px auto;
+}
+
+.card-white {
+	background: white;
+    padding: 30px;
+    margin: 40px;
+    box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.1);
+    border-radius: 6px;
+    width: 90%;
+    max-width: 700px;
+   	margin: 30px auto;
+   	text-align: center;
+}
+
+.img-circle {
+	width: 300px;
+	border-radius: 50%;
+}
+.btn-pink {
+	background-color:#FF88BA;
+	color: white;
+	padding: 9px 11px;
+	border-radius: 6px;
+}
+.btn-pink:hover {
+	background-color: black;
+	color:white;
+}
+.list-inline {
+	list-style: none;
+	padding-left: 0px;
+}
+.list-inline li {
+	display: inline;
+	padding: 10px;
+}
+.list-inline i {
+	font-size: 50px;	
+}
+.list-inline i:hover {
+	color: #0B192C;	
+}
+#intro p {
+	margin-bottom: 40px;
+}
+
+@media (max-width: 760px) {
+	.container {
+		width: 95%;
+		padding: 0 15px auto;
+	}
+}
+
+@media (max-width: 500px) {
+	.container {
+		width: 95%;
+		padding: 0 15px auto;
+	}
+}
+
+@media (max-width: 400px) {
+	.container {
+		width: 95%;
+		padding: 0 15px auto;
+	}
+}
+
+@media (max-width: 300px) {
+	.container {
+		width: 95%;
+		padding: 0 15px auto;
+	}
+}
